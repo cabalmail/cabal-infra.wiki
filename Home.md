@@ -4,7 +4,7 @@ Future home for Cabalmail documentation.
 
 # Roadmap
 
-Version 1.0.0 is well defined, but the rest should be considered tentative.
+Version 0.1.0 is well defined, but the rest should be considered tentative.
 
 |Major Version|Target Features                                                                              |
 |-------------|---------------------------------------------------------------------------------------------|
