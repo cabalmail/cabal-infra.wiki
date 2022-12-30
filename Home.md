@@ -24,3 +24,6 @@
 | 1.6.0   | CI/CD for Android app.                                                                              |             |
 | 1.7.0   | iOS App Store release.                                                                              |             |
 | 1.8.0   | Google Play or other Android store release.                                                         |             |
+| 2.0.0   | RSS reader for web client.                                                                          |             |
+| 2.1.0   | RSS reader for iOS app.                                                                             |             |
+| 2.2.0   | RSS reader for Android app.                                                                         |             |
