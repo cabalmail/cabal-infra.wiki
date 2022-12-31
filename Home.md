@@ -5,8 +5,8 @@
 | Version | Target Features                                                                                     | Status      |
 | ------- | --------------------------------------------------------------------------------------------------- | ----------- |
 | 0.1.0   | Complete functioning infrastructure; admin app supports creation and revocation of addresses.       | Done        |
-| 0.2.0   | App includes full browser-based IMAP mail client.                                                   | In Progress |
-| 0.3.0   | IMAP derives address configuration from database at run-time.                                       |             |
+| 0.2.0   | App includes full browser-based IMAP mail client.                                                   | Done        |
+| 0.3.0   | IMAP derives address configuration from database at run-time.                                       | In Progress |
 | 0.4.0   | SMTP derives address configuration from database at run-time.                                       |             |
 | 0.4.1   | Chef deprecated.                                                                                    |             |
 | 0.5.0   | Migrate from EC2 instances to containers.                                                           |             |
