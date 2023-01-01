@@ -8,8 +8,8 @@
 | 0.2.0   | App includes full browser-based IMAP mail client.                                                   | Done        |
 | 0.3.0   | Migrate from EC2 instances to containers.                                                           | In Progress |
 | 0.4.0   | IMAP mail client From: field allows pick or create; for replies, defaults to addressee of original. |             |
-| 0.7.0   | Native app for iOS.                                                                                 |             |
-| 0.8.0   | Stabilize.                                                                                          |             |
+| 0.5.0   | Native app for iOS.                                                                                 |             |
+| 0.6.0   | Stabilize.                                                                                          |             |
 | 1.0.0   | Production-ready release.                                                                           |             |
 | 1.1.0   | Admin app for approving, disabling/enabling, users.                                                 |             |
 | 1.2.0   | Native app for Android.                                                                             |             |
