@@ -6,8 +6,8 @@
 | ------- | --------------------------------------------------------------------------------------------------- | ----------- |
 | 0.1.0   | Complete functioning infrastructure; admin app supports creation and revocation of addresses.       | Done        |
 | 0.2.0   | App includes full browser-based IMAP mail client.                                                   | Done        |
-| 0.3.0   | IMAP mail client From: field allows pick or create; for replies, defaults to addressee of original. | In Progress |
-| 0.3.1   | Update documentation with new UI features.                                                          |             |
+| 0.3.0   | IMAP mail client From: field allows pick or create; for replies, defaults to addressee of original. | Done        |
+| 0.3.1   | Update documentation with new UI features.                                                          | In Progress |
 | 0.4.0   | Migrate from EC2 instances to containers.                                                           |             |
 | 0.5.0   | Native app for iOS.                                                                                 |             |
 | 0.5.1   | Update documentation with iOS app features.                                                         |             |
