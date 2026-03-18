@@ -8,8 +8,8 @@
 | 0.2.0   | App includes full browser-based IMAP mail client.                                                   | Done        |
 | 0.3.0   | IMAP mail client From: field allows pick or create; for replies, defaults to addressee of original. | Done        |
 | 0.3.1   | Update documentation with new UI features.                                                          | Done        |
-| 0.4.0   | Migrate from EC2 instances to containers.                                                           | In Progress |
-| 0.4.1   | Move cert renewal from Terraform to Lambda; User management dashboard.                              |             |
+| 0.4.0   | Migrate from EC2 instances to containers.                                                           | Done        |
+| 0.4.1   | Move cert renewal from Terraform to Lambda; User management dashboard.                              | In Progress |
 | 0.5.0   | Native app for iOS.                                                                                 |             |
 | 0.5.1   | Update documentation with iOS app features.                                                         |             |
 | 0.6.0   | Stabilize.                                                                                          |             |
