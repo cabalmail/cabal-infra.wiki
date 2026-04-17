@@ -11,7 +11,7 @@
 | 0.4.0   | Migrate from EC2 instances to containers.                                                           | Done        |
 | 0.4.1   | Move cert renewal from Terraform to Lambda; Modernize web client.                                   | Done        |
 | 0.5.0   | User management dashboard.                                                                          | In Progress |
-| 0.6.0   | Native app for iOS.                                                                                 | Planning    |
+| 0.6.0   | Native app for iOS.                                                                                 | In Progress |
 | 0.6.1   | Update documentation with iOS app features.                                                         | Planning    |
 | 0.7.0   | Stabilize.                                                                                          |             |
 | 1.0.0   | Production-ready release.                                                                           |             |
