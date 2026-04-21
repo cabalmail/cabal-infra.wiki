@@ -13,7 +13,7 @@
 | 0.5.0   | User management dashboard.                                                                          | Done        |
 | 0.6.0   | Native app for iOS.                                                                                 | Done        |
 | 0.7.0   | Monitoring and alerting.                                                                            | In Progress |
-| 0.8.0   | Overhaul webmail UX.                                                                                | Planning    |
+| 0.8.0   | Overhaul webmail UX.                                                                                | In Progress |
 | 0.9.0   | Stabilize.                                                                                          |             |
 | 1.0.0   | Production-ready release.                                                                           |             |
 | 1.1.0   | Native app for Android.                                                                             |             |
