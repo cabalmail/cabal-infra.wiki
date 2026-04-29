@@ -14,7 +14,7 @@
 | 0.6.0   | Native app for iOS.                                                                                 | Done        |
 | 0.7.0   | Monitoring and alerting.                                                                            | Done        |
 | 0.8.0   | Overhaul webmail UX.                                                                                | Done        |
-| 0.9.0   | Stabilize.                                                                                          | Planning    |
+| 0.9.0   | Stabilize.                                                                                          | In Progress |
 | 1.0.0   | Production-ready release.                                                                           |             |
 | 1.1.0   | Native app for Android.                                                                             |             |
 | 1.2.0   | Quotas.                                                                                             |             |
