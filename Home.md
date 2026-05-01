@@ -19,7 +19,6 @@
 | 1.1.x   | Native app for Android.                                                                             |             |
 | 1.2.x   | Quotas.                                                                                             |             |
 | 1.3.x   | Framework for developing procmail-like features (forwarding, marking-read, etc.).                   |             |
-| 1.3.x   | Expose UI for auto-forwarding.                                                                      |             |
 | 1.4.x   | iOS App Store release.                                                                              |             |
 | 1.5.x   | Google Play or other Android store release.                                                         |             |
 | 1.6.x   | Stabilize.                                                                                          |             |
