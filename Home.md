@@ -2,6 +2,8 @@
 
 ## Roadmap
 
+This table captures high-level goals for each minor point update. Detailed planning documents are kept in the repository under [docs/](https://github.com/cabalmail/cabal-infra/docs).
+
 | Version | Target Features                                                                                     | Status      |
 | ------- | --------------------------------------------------------------------------------------------------- | ----------- |
 | 0.1.0   | Complete functioning infrastructure; admin app supports creation and revocation of addresses.       | Done        |
