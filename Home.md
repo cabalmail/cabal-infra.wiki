@@ -2,7 +2,7 @@
 
 ## Roadmap
 
-This table captures high-level goals for each minor point update. Detailed planning documents are kept in the repository under [docs/](https://github.com/cabalmail/cabal-infra/docs).
+This table captures high-level goals for each minor point update. Detailed planning documents are kept in the repository under [docs/](https://github.com/cabalmail/cabal-infra/tree/main/docs).
 
 | Version | Target Features                                                                                     | Status      |
 | ------- | --------------------------------------------------------------------------------------------------- | ----------- |
