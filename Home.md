@@ -25,6 +25,4 @@ This table captures high-level goals for each minor point update. Detailed plann
 | 1.4.x   | iOS App Store release.                                                                              |             |
 | 1.5.x   | Google Play or other Android store release.                                                         |             |
 | 1.6.x   | Stabilize.                                                                                          |             |
-| 2.0.x   | RSS reader for web client.                                                                          |             |
-| 2.1.x   | RSS reader for iOS app.                                                                             |             |
-| 2.2.x   | RSS reader for Android app.                                                                         |             |
+| 2.0.x   | RSS reader.                                                                                         | Planning    |
