@@ -7,8 +7,8 @@ This table captures high-level goals for each minor point update. Detailed plann
 | Version | Target Features                                                                                     | Status      |
 | ------- | --------------------------------------------------------------------------------------------------- | ----------- |
 | 0.1.0   | Complete functioning infrastructure; admin app supports creation and revocation of addresses.       | Done        |
-| 0.2.0   | [App includes full browser-based IMAP mail client](/cabalmail/cabal-infra/tree/main/docs/0.2.x).    | Done        |
-| 0.3.0   | [IMAP mail client From: field allows pick or create](/cabalmail/cabal-infra/tree/main/docs/0.3.x).  | Done        |
+| 0.2.0   | App includes full browser-based IMAP mail client.                                                   | Done        |
+| 0.3.0   | IMAP mail client From: field allows pick or create.                                                 | Done        |
 | 0.4.0   | [Migrate from EC2 instances to containers; move cert renewal from Terraform to Lambda; modernize web client](/cabalmail/cabal-infra/tree/main/docs/0.4.x). | Done        |
 | 0.5.x   | [User management dashboard](/cabalmail/cabal-infra/tree/main/docs/0.5.x).                           | Done        |
 | 0.6.x   | [Native app for iOS](/cabalmail/cabal-infra/tree/main/docs/0.6.x).                                  | Done        |
