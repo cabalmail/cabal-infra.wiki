@@ -7,7 +7,7 @@ This table captures high-level goals for each minor point update. Detailed plann
 | Version | Target Features                                                                                     | Status      |
 | ------- | --------------------------------------------------------------------------------------------------- | ----------- |
 | 0.1.0   | Complete functioning infrastructure; admin app supports creation and revocation of addresses.       | Done        |
-| 0.2.0   | [App includes full browser-based IMAP mail client](tree/main/docs/2.0.x).                           | Done        |
+| 0.2.0   | [App includes full browser-based IMAP mail client](/cabalmail/cabal-infra/tree/main/docs/2.0.x).    | Done        |
 | 0.3.0   | IMAP mail client From: field allows pick or create; for replies, defaults to addressee of original. | Done        |
 | 0.3.1   | Update documentation with new UI features.                                                          | Done        |
 | 0.4.0   | Migrate from EC2 instances to containers.                                                           | Done        |
