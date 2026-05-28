@@ -19,7 +19,7 @@ This table captures high-level goals for each minor point update. Detailed plann
 | 1.0.x   | Production-ready release. No new features.                                                    |             |
 | 1.1.x   | [Native app for Android](/cabalmail/cabal-infra/tree/main/docs/1.1.x).                        | Planning    |
 | 1.2.x   | [Browser Plugins](/cabalmail/cabal-infra/tree/main/docs/1.2.x).                               | Planning    |
-| 1.3.x   | Framework for developing procmail-like features (forwarding, marking-read, etc.) and quotas.  |             |
+| 1.3.x   | [Procmail rules (forwarding, deleting, etc.)](/cabalmail/cabal-infra/tree/main/docs/1.3.x).   | Planning    |
 | 1.4.x   | iOS App Store release.                                                                        |             |
 | 1.5.x   | Google Play or other Android store release.                                                   |             |
 | 1.6.x   | Stabilize.                                                                                    |             |
