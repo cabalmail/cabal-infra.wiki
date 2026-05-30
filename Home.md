@@ -14,8 +14,8 @@ This table captures high-level goals for each minor point update. Detailed plann
 | 0.6.x   | [Native app for iOS](/cabalmail/cabal-infra/tree/main/docs/0.6.x).                            | Done        |
 | 0.7.x   | [Monitoring and alerting](/cabalmail/cabal-infra/tree/main/docs/0.7.x).                       | Done        |
 | 0.8.x   | [Overhaul webmail UX](/cabalmail/cabal-infra/tree/main/docs/0.8.x).                           | Done        |
-| 0.9.x   | [Stabilize and polish](/cabalmail/cabal-infra/tree/main/docs/0.9.x).                          | In Progress |
-| 0.10.x  | [Harden](/cabalmail/cabal-infra/tree/main/docs/0.10.x).                                       | Planning    |
+| 0.9.x   | [Stabilize and polish](/cabalmail/cabal-infra/tree/main/docs/0.9.x).                          | Done        |
+| 0.10.x  | [Harden](/cabalmail/cabal-infra/tree/main/docs/0.10.x).                                       | In Progress |
 | 1.0.x   | Production-ready release. No new features.                                                    |             |
 | 1.1.x   | [Native app for Android](/cabalmail/cabal-infra/tree/main/docs/1.1.x).                        | Planning    |
 | 1.2.x   | [Browser Plugins](/cabalmail/cabal-infra/tree/main/docs/1.2.x).                               | Planning    |
