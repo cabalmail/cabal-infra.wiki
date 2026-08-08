@@ -18,7 +18,7 @@ This table captures high-level goals for each minor point update. Detailed plann
 | 0.10.x    | [Harden](/cabalmail/cabal-infra/tree/main/docs/0.10.x).                                                  | Done        |
 | 0.11.x    | [Push Notifications](/cabalmail/cabal-infra/tree/main/docs/0.11.x).                                      | Done        |
 | 1.0.x     | Production-ready release. No new features.                                                               |             |
-| 1.1.x     | [Native app for Android](/cabalmail/cabal-infra/tree/main/docs/1.1.x).                                   | Planning    |
+| 1.1.x     | Native apps for [Android and Linux](/cabalmail/cabal-infra/tree/main/docs/1.1.x).                        | In Progress |
 | 1.2.x     | [Browser Plugins](/cabalmail/cabal-infra/tree/main/docs/1.2.x).                                          | Planning    |
 | 1.3.x     | [Procmail rules (forwarding, deleting, etc.)](/cabalmail/cabal-infra/tree/main/docs/1.3.x).              | Planning    |
 | 1.4.x     | iOS App Store release.                                                                                   |             |
