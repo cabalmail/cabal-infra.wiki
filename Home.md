@@ -18,11 +18,12 @@ This table captures high-level goals for each minor point update. Detailed plann
 | 0.10.x    | [Harden](/cabalmail/cabal-infra/tree/main/docs/0.10.x).                                                  | Done        |
 | 0.11.x    | [Push Notifications](/cabalmail/cabal-infra/tree/main/docs/0.11.x).                                      | Done        |
 | 1.0.x     | Production-ready release. No new features.                                                               |             |
-| 1.1.x     | Native apps for [Android and Linux](/cabalmail/cabal-infra/tree/main/docs/1.1.x).                        | In Progress |
-| 1.2.x     | [Browser Plugins](/cabalmail/cabal-infra/tree/main/docs/1.2.x).                                          | Planning    |
-| 1.3.x     | [Procmail rules (forwarding, deleting, etc.)](/cabalmail/cabal-infra/tree/main/docs/1.3.x).              | Planning    |
-| 1.4.x     | iOS App Store release.                                                                                   |             |
-| 1.5.x     | Google Play or other Android store release.                                                              |             |
-| 1.6.x     | Stabilize.                                                                                               |             |
-| 2.0.x     | [RSS reader](/cabalmail/cabal-infra/tree/main/docs/2.0.x).                                               | Planning    |
+| 1.1       | Support for Spotlight search                                                                             | In Progress |
+| 1.x       | Native apps for [Android and Linux](/cabalmail/cabal-infra/tree/main/docs/1.1.x).                        | In Progress |
+| 1.x       | [Browser Plugins](/cabalmail/cabal-infra/tree/main/docs/1.2.x).                                          | Planning    |
+| 1.x       | [Procmail rules (forwarding, deleting, etc.)](/cabalmail/cabal-infra/tree/main/docs/1.3.x).              | Planning    |
+| 1.x       | iOS App Store release.                                                                                   |             |
+| 1.x       | Google Play or other Android store release.                                                              |             |
+| 1.x       | Stabilize.                                                                                               |             |
+| 2.x       | [RSS reader](/cabalmail/cabal-infra/tree/main/docs/2.0.x).                                               | Planning    |
 | Tentative | [Uncommitted plans that may or may not be implemented](/cabalmail/cabal-infra/tree/main/docs/tentative). | Planning    |
