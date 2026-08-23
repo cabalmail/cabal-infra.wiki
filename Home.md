@@ -17,7 +17,7 @@ This table captures high-level goals for each minor point update. Detailed plann
 | 0.9.x     | [Stabilize and polish](/cabalmail/cabal-infra/tree/main/docs/0.9.x).                                     | Done        |
 | 0.10.x    | [Harden](/cabalmail/cabal-infra/tree/main/docs/0.10.x).                                                  | Done        |
 | 0.11.x    | [Push Notifications](/cabalmail/cabal-infra/tree/main/docs/0.11.x).                                      | Done        |
-| 1.0.x     | Production-ready release. No new features.                                                               |             |
+| 1.0       | [Close public IMAP and SMTP-out](/cabalmail/cabal-infra/tree/main/docs/1.x/private-imap-smtp-plan.md).   | Done        |
 | 1.1       | Support for Spotlight search                                                                             | Done        |
 | 1.3       | [Native app for Android](/cabalmail/cabal-infra/tree/main/docs/1.x/android-client-plan.md).              | Done        |
 | 1.x       | [Notifications for Android](/cabalmail/cabal-infra/tree/main/docs/1.x/android-push-notifications.md).    | In Progress |
