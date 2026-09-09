@@ -21,9 +21,8 @@ This table captures high-level goals for each minor point update. Detailed plann
 | 1.1       | Support for Spotlight search                                                                             | Done        |
 | 1.3       | [Native app for Android](/cabalmail/cabal-infra/tree/main/docs/1.x/android-client-plan.md).              | Done        |
 | 1.x       | [Notifications for Android](/cabalmail/cabal-infra/tree/main/docs/1.x/android-push-notifications.md).    | Done        |
+| 1.x       | [Procmail rules](/cabalmail/cabal-infra/tree/main/docs/1.x/user-mail-rules-plan.md).                     | Done        |
 | 1.x       | [Native app for Linux](/cabalmail/cabal-infra/tree/main/docs/1.x/linux-client-plan.md).                  | In Progress |
-| 1.x       | [Browser Plugins](/cabalmail/cabal-infra/tree/main/docs/1.x/browser-extension-plan.md).                  | Planning    |
-| 1.x       | [Procmail rules](/cabalmail/cabal-infra/tree/main/docs/1.x/user-mail-rules-plan.md).                     | In Progress |
-| 1.x       | Stabilize.                                                                                               |             |
-| 2.x       | [RSS reader](/cabalmail/cabal-infra/tree/main/docs/2.x).                                                 | Planning    |
+| 1.x       | [Browser Plugins](/cabalmail/cabal-infra/tree/main/docs/1.x/browser-extension-plan.md).                  | In Progress |
+| 1.x       | [RSS reader](/cabalmail/cabal-infra/tree/main/docs/2.x).                                                 | Planning    |
 | Tentative | [Uncommitted plans that may or may not be implemented](/cabalmail/cabal-infra/tree/main/docs/tentative). | Planning    |
